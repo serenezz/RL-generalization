@@ -1,0 +1,10 @@
+Model,Environment,Mean Reward,Std Reward
+1. Baseline,Env A (Train),500.0,0.0
+1. Baseline,Env B (In-Dist),500.0,0.0
+1. Baseline,Env C (Extreme OOD),213.36,104.45338864776002
+2. Simple DR,Env A (Train),500.0,0.0
+2. Simple DR,Env B (In-Dist),500.0,0.0
+2. Simple DR,Env C (Extreme OOD),219.6,109.63931776511563
+3. Full DR,Env A (Train),500.0,0.0
+3. Full DR,Env B (In-Dist),500.0,0.0
+3. Full DR,Env C (Extreme OOD),447.39,92.39403606294077
